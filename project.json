@@ -1,0 +1,106 @@
+{
+  "title": "Lipi",
+  "words": "Alphabet ancestry",
+  "what": [
+    "One letter from Ashoka's rock splits into the scripts of half of Asia.",
+    "Tap a letter carved about 250 BCE and watch 2,300 years go by. Hindi, Tamil, Kannada, Thai, Tibetan, Burmese, Balinese and dozens more grow out of it on a stone wheel.",
+    "Then play: crack Brahmi the way it was cracked in 1837, guess which modern letter came from which, copy a letter until it drifts, and carve your own name."
+  ],
+  "pictures": [
+    {
+      "src": "shots/wheel.jpg",
+      "say": "One letter, 2,300 years"
+    },
+    {
+      "src": "shots/road.jpg",
+      "say": "Ka on a copper plate"
+    },
+    {
+      "src": "shots/pillar.jpg",
+      "say": "Reading Ashoka's pillar"
+    },
+    {
+      "src": "shots/name.jpg",
+      "say": "Your name in Brahmi"
+    }
+  ],
+  "use": [
+    "Tap the letter.",
+    "Tap any script on the rim to follow its letter stop by stop, on stone, copper and palm leaf.",
+    "Open Play and crack the code. It takes about ten minutes and ends with you reading a real inscription.",
+    "Type your name and save the picture."
+  ],
+  "built": [
+    "Every letter is turned into the line its pen would follow. A program finds the middle of each stroke, keeps the corners, and matches the strokes of parent and child so one can bend into the other.",
+    "The in-between alphabets were picked letter by letter from scanned plates printed in 1918: 13 alphabets, 420 letters.",
+    "The stone is lit live. Each letter is a dent in the surface, and the lamp follows your finger.",
+    "Coloured letters are real forms. Grey ones are the computer filling the gap between two real forms."
+  ],
+  "stack": [
+    {
+      "name": "WebGL",
+      "why": "lights the stone, copper and palm leaf"
+    },
+    {
+      "name": "Canvas",
+      "why": "draws and bends the letters"
+    },
+    {
+      "name": "Plain JavaScript",
+      "why": "the whole site, with no framework and no build step"
+    },
+    {
+      "name": "Python, OpenCV, scikit-image",
+      "why": "traced the letters and matched the strokes, once, before publishing"
+    },
+    {
+      "name": "HarfBuzz and FontTools",
+      "why": "read the letter shapes out of the Noto fonts"
+    }
+  ],
+  "research": [
+    {
+      "text": "The 13 ancient stages are traced from this book's plates. Ojha redrew each letter from dated inscriptions.",
+      "source": "G. H. Ojha, Bharatiya Prachin Lipimala, 2nd edition, 1918",
+      "url": "https://archive.org/details/in.ernet.dli.2015.350200"
+    },
+    {
+      "text": "Which script came from which, for the north and for Southeast Asia.",
+      "source": "The Unicode Standard 15.1, chapters 14 and 16",
+      "url": "https://www.unicode.org/versions/Unicode15.1.0/ch16.pdf"
+    },
+    {
+      "text": "The gifts you read first are real donor records from Sanchi.",
+      "source": "G. Bühler, Epigraphia Indica II, 1894",
+      "url": "https://jainqq.org/explore/032556/108"
+    },
+    {
+      "text": "How the repeated word for gift opened Brahmi in 1837. The game follows the same order.",
+      "source": "Sinha and Mitra, Journal of the Asiatic Society 66, 2024",
+      "url": "https://www.imsc.res.in/~sitabhra/papers/Sinha_Mitra_JAS_2024.pdf"
+    },
+    {
+      "text": "The final inscription, on Ashoka's pillar at Lumbini.",
+      "source": "E. Hultzsch, Inscriptions of Asoka, 1925",
+      "url": "https://en.wikipedia.org/wiki/Lumbini_pillar_inscription"
+    },
+    {
+      "text": "Shapes of Ashokan Brahmi and of the later scripts.",
+      "source": "Noto fonts",
+      "url": "https://fonts.google.com/noto"
+    }
+  ],
+  "limits": [
+    "Later scripts come from one typeface each, so they show a standard style and not every hand.",
+    "Every letter is drawn with the same pen. Thick and thin strokes are lost.",
+    "Ojha drew his plates by hand, and some of his dates have been argued over since.",
+    "Scholars still disagree about some branches, such as Meetei, Limbu and the Philippine scripts. The Sources page lists them.",
+    "A few stages have no letters yet: Old Mon, Old Khmer, Sukhothai, Lik Tai, Landa and the early Philippine line.",
+    "Name spelling follows simple rules for Indian names in English letters, so check it before you frame it."
+  ],
+  "know": [
+    "Hindi, Tamil, Thai and Tibetan letters all grew from one script.",
+    "The Kannada, Thai and Hindi letters for k all began as a plain plus sign.",
+    "One repeated word, gift, let the world read Ashoka again."
+  ]
+}
