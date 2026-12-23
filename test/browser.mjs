@@ -1,7 +1,7 @@
 // Plays the whole site in Chrome. Needs playwright. Run: node test/browser.mjs [url]
 import { createRequire } from 'node:module'; import assert from 'node:assert/strict';
 const { chromium } = createRequire(process.env.PLAYWRIGHT || import.meta.url)('playwright');
-const url = process.argv[2] || 'http://localhost:8123/', only = process.argv[3];
+const url = process.argv[2] || 'http://localhost:8123/play.html', only = process.argv[3];
 const b = await chromium.launch({ executablePath: process.env.CHROME, args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 const local = /localhost/.test(url), jobs = [], bad = [];
 const test = (name, opt, f) => { if (!only || name.includes(only)) jobs.push(async () => {
