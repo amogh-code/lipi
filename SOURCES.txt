@@ -1,0 +1,19 @@
+Scans of out-of-copyright books (all published before 1929).
+
+ojha.djvu
+  Title:  Bharatiya Prachin Lipimala (भारतीय प्राचीन लिपिमाला), second edition
+  Author: Gaurishankar Hirachand Ojha
+  Year:   1918
+  Page:   https://commons.wikimedia.org/wiki/File:%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%80%E0%A4%AF_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%9A%E0%A5%80%E0%A4%A8_%E0%A4%B2%E0%A4%BF%E0%A4%AA%E0%A4%BF%E0%A4%AE%E0%A4%BE%E0%A4%B2%E0%A4%BE.djvu
+
+burnell.pdf
+  Title:  Elements of South-Indian Palaeography, from the Fourth to the Seventeenth Century A.D., second edition
+  Author: A. C. Burnell
+  Year:   1878
+  Page:   https://commons.wikimedia.org/wiki/File:Elements_of_south-Indian_pal%C3%A6ography,_from_the_fourth_to_the_seventeenth_century_A.D._-_being_an_introduction_to_the_study_of_South-Indian_inscriptions_and_mss._(IA_cu31924022927507).pdf
+
+banerji.djvu
+  Title:  The Origin of the Bengali Script
+  Author: Rakhal Das Banerji (catalogued as Rakhal-das Vandyopadhyaya)
+  Year:   1919
+  Page:   https://commons.wikimedia.org/wiki/File:The_Origin_of_the_Bengali_Script.djvu
